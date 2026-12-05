@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "2.0.1",
+  "releaseNotes": "Added native cold-start splash branding and release optimizations.",
+  "apkUrl": "https://github.com/QlexBeta/PocketSync/releases/latest/download/app-release.apk"
+}
